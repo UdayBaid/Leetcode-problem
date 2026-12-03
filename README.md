@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/UdayBaid/Leetcode-problem/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/UdayBaid/Leetcode-problem/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/UdayBaid/Leetcode-problem/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/UdayBaid/Leetcode-problem/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/UdayBaid/Leetcode-problem/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/UdayBaid/Leetcode-problem/tree/master/0217-contains-duplicate) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/UdayBaid/Leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/UdayBaid/Leetcode-problem/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/UdayBaid/Leetcode-problem/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/UdayBaid/Leetcode-problem/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/UdayBaid/Leetcode-problem/tree/master/0242-valid-anagram) |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/UdayBaid/Leetcode-problem/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/UdayBaid/Leetcode-problem/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/UdayBaid/Leetcode-problem/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/UdayBaid/Leetcode-problem/tree/master/0242-valid-anagram) |
@@ -70,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/UdayBaid/Leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/UdayBaid/Leetcode-problem/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/UdayBaid/Leetcode-problem/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/UdayBaid/Leetcode-problem/tree/master/0242-valid-anagram) |
 ## Sliding Window

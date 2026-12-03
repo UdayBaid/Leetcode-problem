@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/UdayBaid/Leetcode-problem/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/UdayBaid/Leetcode-problem/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/UdayBaid/Leetcode-problem/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/UdayBaid/Leetcode-problem/tree/master/0303-range-sum-query-immutable) |
 ## Two Pointers
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/UdayBaid/Leetcode-problem/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/UdayBaid/Leetcode-problem/tree/master/0303-range-sum-query-immutable) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/UdayBaid/Leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/UdayBaid/Leetcode-problem/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
